@@ -2,9 +2,7 @@
 
 An automated workflow built in **n8n** that receives resumes by email, extracts their text, analyses them with an **OpenAI-powered AI Agent**, and saves the structured results into **Google Sheets**, with no manual copying or reading of resumes.
 
-![n8n workflow](screenshots/workflow.png)
 
----
 
 ## Problem Statement
 
